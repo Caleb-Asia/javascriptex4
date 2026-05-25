@@ -12,3 +12,4 @@ else {
 if (score === 100) {
     console.log("You are perfect!")
 }
+//Mubaarik Davids was my partner//
